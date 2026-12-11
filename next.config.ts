@@ -7,7 +7,8 @@ const nextConfig: NextConfig = {
   // Only the homepage hero photo goes through Vercel's image optimisation
   // (resized + cached at the edge, because the WordPress server is slow).
   images: {
-    remotePatterns: [new URL("https://shopcelino.com/wp-content/uploads/**")],
+    // WordPress (and its media) lives at wp.shopcelino.com; shopcelino.com itself is this site.
+    remotePatterns: [new URL("https://wp.shopcelino.com/wp-content/uploads/**")],
     qualities: [80],
   },
   turbopack: {

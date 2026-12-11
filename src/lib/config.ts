@@ -8,9 +8,9 @@ export const SITE = {
   /** Short description used in search results and social previews. */
   description:
     "Shop women's dresses, lingerie, sleepwear, tops and sweaters at Shop Celino. New styles added often, with sale prices every day.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://shopcelino.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.shopcelino.com",
   /** Default image for social previews: the homepage hero photo (a real Shop Celino product photo). */
-  shareImage: "https://shopcelino.com/wp-content/uploads/2026/09/CEWM0163.jpg",
+  shareImage: "https://wp.shopcelino.com/wp-content/uploads/2026/09/CEWM0163.jpg",
 };
 
 /**

@@ -16,7 +16,8 @@ export async function GET(req: NextRequest) {
   } catch {
     return new Response("Bad src", { status: 400 });
   }
-  const allowed = new Set([new URL(wpBase()).host, "shopcelino.com", "www.shopcelino.com"]);
+  // Only the WordPress host (shopcelino.com / www now point at this site, not at WordPress).
+  const allowed = new Set([new URL(wpBase()).host, "wp.shopcelino.com"]);
   if (
     !["https:", "http:"].includes(url.protocol) ||
     !allowed.has(url.host) ||

@@ -27,7 +27,7 @@ const RAIL_GARMENTS = railGarments as { productId: number; front: Garment; back?
 
 /** Hero photo: a real Shop Celino model shot (from the store's own product photography, white studio backdrop). */
 const HERO_IMAGE = {
-  src: "https://shopcelino.com/wp-content/uploads/2026/09/CEWM0163.jpg",
+  src: "https://wp.shopcelino.com/wp-content/uploads/2026/09/CEWM0163.jpg",
   alt: "Model wearing a yellow off-the-shoulder blouse from Shop Celino",
 };
 
@@ -298,9 +298,9 @@ async function HomeContent() {
 
 /** Real Shop Celino product photos chosen for the Fit & Style Guide (full-length dress for fit, everyday outfits for style). */
 const GUIDE_IMAGES = {
-  size: { src: "https://shopcelino.com/wp-content/uploads/2026/09/CEBDR065_1.jpg", alt: "Model in an olive belted maxi dress with a side slit against a warm beige wall", position: "50% 8%" },
-  style: { src: "https://shopcelino.com/wp-content/uploads/2026/09/CEBL152_1.jpg", alt: "Model in a grey tunic top and jeans at an outdoor café" },
-  drawer: { src: "https://shopcelino.com/wp-content/uploads/2026/09/CESW033_1.jpg", alt: "Model in a white long-sleeve top and jeans outdoors" },
+  size: { src: "https://wp.shopcelino.com/wp-content/uploads/2026/09/CEBDR065_1.jpg", alt: "Model in an olive belted maxi dress with a side slit against a warm beige wall", position: "50% 8%" },
+  style: { src: "https://wp.shopcelino.com/wp-content/uploads/2026/09/CEBL152_1.jpg", alt: "Model in a grey tunic top and jeans at an outdoor café" },
+  drawer: { src: "https://wp.shopcelino.com/wp-content/uploads/2026/09/CESW033_1.jpg", alt: "Model in a white long-sleeve top and jeans outdoors" },
 };
 
 /** Fit & Style Guide: real product sizes (see lib/guides.ts) and real store photos. */
